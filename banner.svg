@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#134e4a"/></linearGradient></defs>
+<rect width="1200" height="300" rx="16" fill="url(#g)"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<text x="70" y="128" font-size="58" font-weight="700" fill="#ffffff">QA Engineering Portfolio</text>
+<text x="72" y="178" font-size="26" fill="#99f6e4">Manual Testing  •  Automation  •  API  •  Database</text>
+<text x="72" y="226" font-size="20" fill="#cbd5e1">Java · Selenium · Playwright · TypeScript · Postman · SQL</text>
+</g>
+<g transform="translate(1040 150)" fill="none" stroke="#2dd4bf" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><circle r="70"/><path d="M-30 2 L-8 26 L34 -22"/></g>
+</svg>
